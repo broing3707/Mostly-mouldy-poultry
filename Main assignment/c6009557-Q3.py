@@ -28,3 +28,23 @@ while True:
         print("too low")
     else:
         print("too high")
+    guess4 = int(input("select your fourth guess"))
+    if guess4 == rand:
+        print("correct!!!!")
+        break
+    elif guess4 < rand:
+        print("too low")
+    else:
+        print("too high")
+    guess5 = int(input("select your fifth guess"))
+    if guess5 == rand:
+        print("correct!!!!")
+        break
+    elif guess3 < rand:
+        print("too low")
+        print("you lose")
+        break
+    else:
+        print("too high")
+        print("you lose")
+        break
